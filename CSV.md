@@ -9,12 +9,12 @@ csv
 │   │   └───sound
 │   └───playeraction
 │       └───00                          player actions config?
-├───adv                                 scripted scenario
+├───adv                                 scripted scenario lines
 │   └───scenario
 │       ├───c-10
 │       │   └───00
 │       ... many more...
-├───communication                       encounter interaction
+├───communication                       encounter interaction lines
 │   ├───info_00
 │   └───info_06
 ├───custom                              scene and coordinate config
