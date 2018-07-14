@@ -1,2 +1,1 @@
-How IK animations work:
 
