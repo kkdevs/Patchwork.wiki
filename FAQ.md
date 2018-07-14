@@ -1,10 +1,10 @@
-# I run the launcher, and it gets stuck entering FreeH/other places
+### I run the launcher, and it gets stuck entering FreeH/other places
 
 This typically means outdated game. Patchwork runs only with latest DLC (both
 paid and free) at a given time. It will never support older versions of the
 game (apart from older releases that is).
 
-# I removed mod from mod/ directory, but it still appears in patchwork
+### I removed mod from mod/ directory, but it still appears in patchwork
 
 Zipped mods compatibility works by extracting those, and converting
 back to canonical on-disk format equivalent to that of a hard mod in separate
@@ -16,21 +16,21 @@ disabled if you want to handle extracted mods on your own.
 Mods are kept on disk like this to conserve memory (roughly 2GB for heavily
 modded game).
 
-# I get missing clothing/hairs/face parts
+### I get missing clothing/hairs/face parts
 
 Could be a mod problem or pw problem. Try globally disabling mods (first unsafe,
 then normal ones) to see if problem persists.
 
-# DLL script X does not work with patchwork
+### DLL script X does not work with patchwork
 
 Compatibility is maintained only for commonly used plugins.
 
-# I get very low fps
+### I get very low fps
 
 This typically mean some plugin is conflicting with pw and is spamming errors
 every rendered frame.
 
-# How do i find which plugin is conflicting with patchwork? I have dozens!
+### How do i find which plugin is conflicting with patchwork? I have dozens!
 
 Patchwork can enable plugins while the game is running.
 
@@ -44,7 +44,7 @@ Patchwork can enable plugins while the game is running.
 Optionally, you can open an issue and request compatibility to be fixed for
 particular plugin.
 
-# I have an issue I can't solve on my own
+### I have an issue I can't solve on my own
 
 Open issue and describe the problem. If the game breaks very badly for no
 apparent reason:
