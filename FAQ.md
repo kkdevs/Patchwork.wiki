@@ -16,7 +16,7 @@ disabled if you want to handle extracted mods on your own.
 Mods are kept on disk like this to conserve memory (roughly 2GB for heavily
 modded game).
 
-### I get missing clothing/hairs/face parts
+### I get missing clothing/hairs/head/body parts
 
 Could be a mod problem or pw problem. Try globally disabling mods (first unsafe,
 then normal ones) to see if problem persists.
