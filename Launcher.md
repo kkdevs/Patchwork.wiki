@@ -33,7 +33,7 @@ Trace should be always enabled, spam logging increases verbosity.
 * Cache mod metadata. Faster startup times, but can be unstable. Delete `patchwork/cache` if you encounter stale metadata problem, or just keep this disabled.
 
 ### HiPoly overworld
-* Spawn high poly characters on school grounds. High resource usage. You may also want to use high poly talk scenes in conjuction with this.
+* Spawn high poly characters on school grounds. High resource usage. You should disable low poly talk scenes in conjuction with this.
 
 ### H rendering
 * Sync o_mnpb - set female private parts to body painted texture (main & sub color).
