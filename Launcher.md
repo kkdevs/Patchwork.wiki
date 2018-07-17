@@ -37,7 +37,7 @@ Trace should be always enabled, spam logging increases verbosity.
 
 ### H rendering
 * Sync o_mnpb - set female private parts to body painted texture (main & sub color).
-* o_mnpb hide - special meshes for private parts, and assume full body female decensor
+* o_mnpb hide - no special meshes for private parts, instead assume full body female decensor
 * Sync o_dankon - set male private parts to body painted texture (main & sub color). Assumes main body texture is accounting for this, or you'll get distorted result.
 * No telescope - disable telescopign "accordion" for most H positions
 
