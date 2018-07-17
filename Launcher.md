@@ -52,6 +52,12 @@ Now set scale very high or low - like 16 or 0.25. You should get a checkerboard 
 
 Here you can set base body files (ie uncensors) separately for gender. The files can be both in abdata or mod folder, what is set is simply the name the game normally looks for, and further filename resolution is done as usual.
 
+### Misc
+* On top -
+* Disable Launcher -
+* (bench) replace all character textures with a white dot -
+* Fast exit -
+
 ### Performance
 * Lazy asset GC -
 * Lazy GC -
