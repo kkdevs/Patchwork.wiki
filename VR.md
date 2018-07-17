@@ -13,3 +13,5 @@ With plugin fixed up, the following files are copied into places:
 
 Best is to just use the official zip, and replace koikatuvr.dll with the one you
 compiled.
+
+If you have issues / questions, there's a topic for VR https://github.com/kkdevs/Patchwork/issues/6
