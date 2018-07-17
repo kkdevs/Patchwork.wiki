@@ -42,7 +42,7 @@ Trace should be always enabled, spam logging increases verbosity.
 * No telescope - disable telescopign "accordion" for most H positions
 
 ### Clip masking
-Without telescoping, dick can now clip through body in H. To prevent this, it needs to be configured. The values are generally different for each decensor, as it depends on UV mapping.
+Without telescoping, dick can now clip through body in H. To prevent this, you can enable and configure alpha mask which automatically hides the part of the texture before it would show clipped. The values are generally different for each decensor, as it depends on UV mapping.
 
 To do this, open male character in studio and enable `Simulate` - this will animate extend-retract texture mask.
 
