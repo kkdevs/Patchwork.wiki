@@ -6,8 +6,8 @@ You need to compile KKVR yourself:
 
 With plugin fixed up, the following files are copied into places:
 
-Copy contents of `Release\Plugins` (dlls and subfolders) into `BepInEx\ipa`
-Copy `Release\IPA\Data\Plugins\x86_64\*.dll `into `Koikatu_data\Mono`
+* Copy contents of `Release\Plugins` (dlls and subfolders) into `BepInEx\ipa`
+* Copy `Release\IPA\Data\Plugins\x86_64\*.dll `into `Koikatu_data\Mono`
 
 Best is to just use the official zip, and replace koikatuvr.dll with the one you
 compiled.
