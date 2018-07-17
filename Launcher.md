@@ -53,6 +53,10 @@ Now set scale very high or low - like 16 or 0.25. You should get a checkerboard 
 Here you can set base body files (ie uncensors) separately for gender. The files can be both in abdata or mod folder, what is set is simply the name the game normally looks for, and further filename resolution is done as usual.
 
 ### Dyn bone physics
+* loop - 
+* reflect -
+* divisor -
+* rate -
 
 ### Painted texture sizes
 
