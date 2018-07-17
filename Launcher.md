@@ -52,13 +52,13 @@ Now set scale very high or low - like 16 or 0.25. You should get a checkerboard 
 
 Here you can set base body files (ie uncensors) separately for gender. The files can be both in abdata or mod folder, what is set is simply the name the game normally looks for, and further filename resolution is done as usual.
 
+### Dyn bone physics
+
 ### Painted texture sizes
 
 Body and face textures are painted from main color and subcolor, and then various tatoos, eye texturs, clothing textures and so on are layered on top of it to form the final texture which is ultimately used by the game.
 
 This changes the size of the substrate texture stuff is being painted on. If you have high resolution body, face or clothing textures, you may need to increase the resolutions in here accordingly to prevent the high res texture paint being downscaled when painted on a base texture too small.
-
-### Dyn bone physics
 
 ### Override postprocessing
 
