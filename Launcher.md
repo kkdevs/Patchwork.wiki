@@ -44,7 +44,7 @@ Trace should be always enabled, spam logging increases verbosity.
 ### Clip masking
 Without telescoping, dick can now clip through body in H. To prevent this, you can enable and configure alpha mask which automatically hides the part of the texture before it would show clipped. The values are generally different for each decensor, as it depends on UV mapping.
 
-To do this, open male character in studio and enable `Simulate` - this will animate extend-retract texture mask.
+To do this, open male character in chara maker and make it naked, and enable `Simulate` checkbox - this will animate extend-retract texture mask as it would do according to animation clip time in H.
 
 Now set scale very high or low - like 16 or 0.25. You should get a checkerboard pattern which illustrates how the mask window moves. Now you want to tweak x and y so that checkerboard tile moves only in horizontal direction. Finally you figure out scale so that one checkerboard tile moves onwards/towards whole dick, masking it and revealing it as a whole repeatedly in horizontal direction - from balls to tip.
 
