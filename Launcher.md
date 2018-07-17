@@ -58,14 +58,6 @@ Here you can set base body files (ie uncensors) separately for gender. The files
 * (bench) replace all character textures with a white dot -
 * Fast exit -
 
-### Performance
-* Lazy asset GC -
-* Lazy GC -
-* Async chara maker loading -
-* Cache mod metadata -
-* Cache scripts to disk -
-* Lazy BGM loading -
-
 ### Dyn bone physics
 * loop - 
 * reflect -
