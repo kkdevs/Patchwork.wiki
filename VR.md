@@ -12,6 +12,6 @@ With plugin fixed up, the following files are copied into places:
 * Copy `Release\IPA\Data\Plugins\x86_64\*.dll `into `Koikatu_data\Mono`
 
 Best is to just use the official zip, and replace koikatuvr.dll with the one you
-compiled.
+compiled. Or you can downloaded a modified, ready-to-go version of KoikatuVR here: https://mega.nz/#!aCp1GYwL!X4io2Jk7R...xLPaEzye6mY3oA
 
 If you have issues / questions, there's a topic for VR https://github.com/kkdevs/Patchwork/issues/6
