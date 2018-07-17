@@ -54,7 +54,7 @@ Here you can set base body files (ie uncensors) separately for gender. The files
 
 ### Misc
 * On top -
-* Disable Launcher -
+* Disable Launcher (edit patchwork.xml to restore) -
 * (bench) replace all character textures with a white dot -
 * Fast exit -
 
