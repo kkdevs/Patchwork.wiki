@@ -58,6 +58,8 @@ Body and face textures are painted from main color and subcolor, and then variou
 
 This changes the size of the substrate texture stuff is being painted on. If you have high resolution body, face or clothing textures, you may need to increase the resolutions in here accordingly to prevent the high res texture paint being downscaled when painted on a base texture too small.
 
+### Dyn bone physics
+
 ### Override postprocessing
 
 Enabling this hard-sets camera effect according to fields you have checked. Whatever else game configures is disregarded if this option is enabled.
