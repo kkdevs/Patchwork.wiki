@@ -67,3 +67,7 @@ Enabling this hard-sets camera effect according to fields you have checked. What
 Most hair have a blue shadow tint. This setting sets the shadow color to that of base hair. Strength is base shadow strength and limit is clamp to avoid having dark areas too dark.
 
 This is a global setting, but there's also a (default off) per character setting in hair section of the maker. If per-character setting is used, the global launcher setting will be ignored.
+
+### Recalculate bust normals
+
+The game ignores normals of the model for bust and recalculates its own at runtime from monob parameters. The setting should disable those and keep the original of the model. Work in progress / may be broken.
