@@ -10,12 +10,25 @@ Script path specifies all the places where to look for scripts and DLL plugins. 
 Mods are loaded from `patchwork/mod` folder, with each mod having its own folder for abdata file structure.
 
 No distinction is made between normal or zip mods as both are pretty much the same.
+#### Load mods from abdata
 
-#### Safe/unsafe mods
+This enables loading of "hardmods" from abdata/. It is good idea to keep this
+off default, and move all mods you need into patchwork/mod. Note that you can't
+disable actual hardmods this way, as those overwrote the original game files.
 
-Safe mods are the ones which replace the bundle in full and work properly as dependency reference as the original AB is never loaded (ie as if it were a hardmod). Most of mods you encounter are safe.
+#### Unsafe mods
 
-Unsafe mods are those which override core game asset bundle (such as `oo_base`) only partially, and as such can't serve as dependency reference for other bundles. As the name implies, unsafe mods may introduce glitches. This happens more frequently in patchwork as opposed to vanilla game, as most assets are now loaded out of order and in parallel increasing the likelihood of broken dependency chain. Vanilla game loads most of these assets sequentially.
+Safe mods are ones which replace .unity3d files contents in full - those work
+properly as dependency reference as the original AB is never loaded (ie as
+if it were a hardmod). Most of mods you encounter are safe.
+
+Unsafe mods are those which override core game asset bundle (such as `oo_base`)
+only partially, and as such can't serve as dependency reference for other bundles.
+As the name implies, unsafe mods may introduce glitches. This happens more
+frequently in patchwork as opposed to vanilla game, as most assets are now
+loaded out of order and in parallel increasing the likelihood of broken
+dependency chain. Vanilla game loads most of these assets sequentially and can
+survive more abuse from unsafe mods.
 
 ### Logging
 
