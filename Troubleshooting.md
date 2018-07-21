@@ -38,4 +38,4 @@ apparent reason:
 * There's now a file `Koikatu_Data/output_log.txt` which contains information
   hinting the source of the problem, attach it to the github issue.
 
-
+If you wish to report the issue anonymously, use https://docs.google.com/spreadsheets/d/1bVUz7gKkcghV-HgzvGn6l6I6w38_F9-CAXaqMVBnT20/edit#gid=0
