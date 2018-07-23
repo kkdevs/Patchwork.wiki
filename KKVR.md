@@ -1,4 +1,4 @@
-KKVR can run under emulated or native IPA.
+KKVR can run under [emulated or native](https://github.com/kkdevs/Patchwork/wiki/IPA-and-BepInEx-support) IPA.
 
 ## Emulated
 
