@@ -1,4 +1,4 @@
-Patchwork attempts to maintain compatibility with both to a high degree. It supports both as a thing emulated wrapper, as well as natively.
+Patchwork attempts to maintain compatibility with both to a high degree. It supports both as a thin emulated wrapper, as well as natively when present in the game install.
 
 # Emulation
 
