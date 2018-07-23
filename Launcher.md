@@ -1,6 +1,6 @@
 ### Scripts
 Patchwork supports multiple formats of code extensions.
-* DLL, bepinex and IPA contract
+* DLL, bepinex and IPA contract, [more on this topic here](https://github.com/kkdevs/Patchwork/wiki/IPA-and-BepInEx-support)
 * Plain C# code script using custom event/trigger dispatch
 
 Script path specifies all the places where to look for scripts and DLL plugins. Scripts can be enabled/disabled at game run time. At game run time, DLLs can be only re-enabled if previously disabled before game launch.
