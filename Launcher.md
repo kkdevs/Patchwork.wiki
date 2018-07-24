@@ -12,9 +12,10 @@ Mods are loaded from `patchwork/mod` folder, with each mod having its own folder
 No distinction is made between normal or zip mods as both are pretty much the same.
 #### Load mods from abdata
 
-This enables loading of "hardmods" from abdata/. It is good idea to keep this
-off default, and move all mods you need into patchwork/mod. Note that you can't
-disable actual hardmods this way, as those overwrote the original game files.
+This enables loading of "hardmods" from `Koikatu/abdata/`. It is advised to keep this off,
+and let the unzip script convert any hardmods from there into a softmod which will be
+put into `Koikatu/patchwork/mod/abdata`. You can then edit that copy like any other mod without
+affecting your vanilla install which depends on the `Koikatu/abdata` folder.
 
 #### Unsafe mods
 
