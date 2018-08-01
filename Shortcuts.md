@@ -1,5 +1,7 @@
-### General
+### In game
+* F6 to save in any part of day as if it were saved at night.
 
+### General
 * Space - hide ui (in H, charastudio)
 
 ### Character maker
