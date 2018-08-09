@@ -1,4 +1,4 @@
-If you have an issue, check [past issues](https://github.com/kkdevs/Patchwork/labels/informative) marked as informative - those are either matter of simple configuration tweak, or not a bug in pw as such.
+If you have an issue, check [past issues](https://github.com/kkdevs/Patchwork/issues?utf8=✓&q=label%3Ainformative+) marked as informative - those are either matter of simple configuration tweak, or not a bug in pw as such.
 
 ### I get missing clothing/hairs/head/body parts
 
